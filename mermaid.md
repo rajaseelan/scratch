@@ -1,3 +1,4 @@
+```mermaid
 ---
 config:
   theme: base
@@ -66,3 +67,4 @@ gantt
 
     section Outcome
     Infrastructure setup for formation-z square 2 is now ready :out1, 2026-01-05, 2026-01-30
+```
