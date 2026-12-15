@@ -13,30 +13,20 @@ config:
     primaryTextColor: "#0F172A"
     primaryBorderColor: "#CBD5E1"
     lineColor: "#94A3B8"
-    
-    %% Gantt Swimlane & Grid Styling
     gridColor: "#E2E8F0"
     todayLineColor: "#3B82F6"
     sectionBkgColor: "#F8FAFC"
     altSectionBkgColor: "#FFFFFF"
     sectionBkgColor2: "#F8FAFC"
-    
-    %% Default Task Bars (Used for the Full-Width Outcome Bar)
     taskBkgColor: "#EFF6FF"
     taskBorderColor: "#3B82F6"
     taskTextColor: "#1E3A8A"
     taskTextOutsideColor: "#334155"
     taskTextDarkColor: "#0F172A"
-    
-    %% Active / In-Progress Task Bars (Emerald Accent)
     activeTaskBkgColor: "#ECFDF5"
     activeTaskBorderColor: "#10B981"
-    
-    %% Completed Task Bars (Muted Neutral UI Card)
     doneTaskBkgColor: "#F1F5F9"
     doneTaskBorderColor: "#94A3B8"
-    
-    %% Critical Path / Blocker Bars (Crisp Rose Accent)
     critBkgColor: "#FEF2F2"
     critBorderColor: "#EF4444"
 ---
