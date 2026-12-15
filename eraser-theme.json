@@ -1,0 +1,37 @@
+{
+  "theme": "base",
+  "gantt": {
+    "barHeight": 30,
+    "barGap": 6,
+    "leftPadding": 170
+  },
+  "themeVariables": {
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "fontSize": "13px",
+    "primaryColor": "#FFFFFF",
+    "primaryTextColor": "#0F172A",
+    "primaryBorderColor": "#CBD5E1",
+    "lineColor": "#94A3B8",
+    "secondaryColor": "#F8FAFC",
+    "tertiaryColor": "#F1F5F9",
+    "clusterBkg": "#F8FAFC",
+    "clusterBorder": "#CBD5E1",
+    "edgeLabelBackground": "#FFFFFF",
+    "gridColor": "#E2E8F0",
+    "todayLineColor": "#3B82F6",
+    "sectionBkgColor": "#F8FAFC",
+    "altSectionBkgColor": "#FFFFFF",
+    "sectionBkgColor2": "#F8FAFC",
+    "taskBkgColor": "#EFF6FF",
+    "taskBorderColor": "#3B82F6",
+    "taskTextColor": "#1E3A8A",
+    "taskTextOutsideColor": "#334155",
+    "taskTextDarkColor": "#0F172A",
+    "activeTaskBkgColor": "#ECFDF5",
+    "activeTaskBorderColor": "#10B981",
+    "doneTaskBkgColor": "#F1F5F9",
+    "doneTaskBorderColor": "#94A3B8",
+    "critBkgColor": "#FEF2F2",
+    "critBorderColor": "#EF4444"
+  }
+}
